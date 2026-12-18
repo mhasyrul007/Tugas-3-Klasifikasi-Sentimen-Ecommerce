@@ -25,4 +25,4 @@ Tahapan pengerjaan meliputi:
 
 ## File
 
-- `klasifikasi_sentimen.ipynb` — Notebook berisi proses dan hasil klasifikasi sentimen.
+- `tugas3_klasifikasi_sentimen.ipynb` — Notebook berisi proses dan hasil klasifikasi sentimen.
